@@ -22,6 +22,14 @@ EMx places observation before expectation, exploration before conclusion, and em
 
 This is a public outreach and discussion repository, separate from the internal EMx development environment. Participation here does not require access to that environment, expensive equipment, paid software or AI. Choose the tools that suit your circumstances.
 
+## Collaborative opportunities
+
+Individuals who demonstrate an interest in EMx research, creative development or technological innovation may express their interest in future collaborative opportunities through this community.
+
+Where appropriate, participants may be invited to contribute to designated EMx development environments following individual consideration. Participation in public discussions, financial support or expressions of interest do not automatically confer collaborative access.
+
+Opportunities will emerge through observation, independent exploration, demonstrated abilities and mutual understanding, rather than predetermined qualifications alone.
+
 ## Neutrality and individuality
 
 EMx seeks cohesion across cultural, spiritual and intellectual perspectives without asking individuals to relinquish their identity, beliefs, culture or personal stance. Respectful differences, complementary observations and independent thought are welcome. Unity does not require uniformity, and no participant is expected to adopt a predetermined answer.
