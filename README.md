@@ -58,7 +58,7 @@ it is neither a requirement nor a substitute for human expression.
 
 ## How to Begin
 
-Introduce yourself through GitHub Discussions, once enabled.
+Introduce yourself through [GitHub Discussions](https://github.com/Windthorn-Paradoxan/EMxOutsideTheBox/discussions).
 
 Consider sharing:
 
@@ -68,9 +68,23 @@ Consider sharing:
 - Resources and tools you are comfortable using.
 - Questions about EMx and its creative potential.
 
-A preferred name or pseudonym is sufficient. Please do not
-include sensitive personal information, unsolicited attachments,
-executable files, or external links in initial introductions.
+A preferred name or pseudonym is sufficient. Communication is text-only.
+Do not include sensitive personal information, unsolicited attachments,
+executables or embedded media. External references may be identified in
+plain text in accordance with the security policy.
+
+## Public Resources and Community Policies
+
+- [Independent researcher, developer and hobbyist guide](https://github.com/Windthorn-Paradoxan/EMxOutsideTheBox/discussions/20)
+- [Founder's Journal — development updates](https://github.com/Windthorn-Paradoxan/EMxOutsideTheBox/discussions/21)
+- [EMx research publications on Zenodo](https://zenodo.org/search?q=%22Shawn%20Hohol%22)
+- [Contributing and collaborative opportunities](CONTRIBUTING.md)
+- [Code of conduct](CODE_OF_CONDUCT.md)
+- [Security and text-only communication policy](SECURITY.md)
+
+EMx's public-facing community, websites and media channels are undergoing
+reconstruction. This project is independently maintained; responses and
+updates may be intermittent. Your patience is appreciated.
 
 ## Respect and Responsibility
 
